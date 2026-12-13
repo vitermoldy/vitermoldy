@@ -175,17 +175,17 @@
 <tr>
 <td width="50%" valign="top">
   <a href="https://github.com/vitermoldy/StudyCabin-v2"><img src="assets/pixel/card-studycabin.svg" width="100%" alt="StudyCabin, three.js and Vite"></a>
-  <br>A study room in a live 3D cabin. A day lasts 24 minutes, with weather, five seasons, animals and your own YouTube music. <a href="https://github.com/vitermoldy/StudyCabin-v1">v1</a> · <a href="https://github.com/vitermoldy/StudyCabin-v2">v2</a>
+  <br>A study room in a live 3D cabin. A day lasts 24 minutes, with weather, five seasons, animals and your own YouTube music. <a href="https://github.com/vitermoldy/StudyCabin-v1">v1</a>, <a href="https://github.com/vitermoldy/StudyCabin-v2">v2</a>
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/vitermoldy/SongPlay-v2"><img src="assets/pixel/card-songplay.svg" width="100%" alt="SongPlay, three.js and YouTube"></a>
-  <br>A glowing CRT TV in a 3D forest clearing that plays your YouTube queue, under the time of day and season you pick. <a href="https://github.com/vitermoldy/SongPlay-v1">v1</a> · <a href="https://github.com/vitermoldy/SongPlay-v2">v2</a>
+  <br>A glowing CRT TV in a 3D forest clearing that plays your YouTube queue, under the time of day and season you pick. <a href="https://github.com/vitermoldy/SongPlay-v1">v1</a>, <a href="https://github.com/vitermoldy/SongPlay-v2">v2</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
   <a href="https://github.com/vitermoldy/PixelFoliov2"><img src="assets/pixel/card-pixelfolio.svg" width="100%" alt="PixelFolio, Astro and TypeScript"></a>
-  <br>A portfolio template where the cursor leaves a trail of pixels that cool from lime to navy. <a href="https://github.com/vitermoldy/PixelFolio">v1</a> · <a href="https://github.com/vitermoldy/PixelFoliov2">v2</a>
+  <br>A portfolio template where the cursor leaves a trail of pixels that cool from lime to navy. <a href="https://github.com/vitermoldy/PixelFolio">v1</a>, <a href="https://github.com/vitermoldy/PixelFoliov2">v2</a>
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/vitermoldy/Viygo-Salon-Web"><img src="assets/pixel/card-viygo.svg" width="100%" alt="Viygo, Laravel 12 and MySQL"></a>
@@ -205,10 +205,10 @@
 </table>
 
 <p align="center">
-  More: <a href="https://github.com/vitermoldy/Modern-Portofolio-Template">Modern Portfolio</a> ·
-  <a href="https://github.com/vitermoldy/Formal-Portofolio-Template">Formal Portfolio</a> ·
-  <a href="https://github.com/vitermoldy/Product-Website-v">Medianta</a> ·
-  <a href="https://github.com/vitermoldy/Tubes-Proweb">Tubes-Proweb</a> ·
+  More: <a href="https://github.com/vitermoldy/Modern-Portofolio-Template">Modern Portfolio</a>,
+  <a href="https://github.com/vitermoldy/Formal-Portofolio-Template">Formal Portfolio</a>,
+  <a href="https://github.com/vitermoldy/Product-Website-v">Medianta</a>,
+  <a href="https://github.com/vitermoldy/Tubes-Proweb">Tubes-Proweb</a> and
   <a href="https://github.com/vitermoldy/msbd-2026">msbd-2026</a>
 </p>
 
