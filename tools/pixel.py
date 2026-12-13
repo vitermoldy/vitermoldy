@@ -1148,6 +1148,19 @@ def main():
     # 94 x 50); kept at 128 colours, since 64 merge the tear into the dusk
     card('card-witchrpg.svg', 'WITCHRPG', 'THREE.JS + MYSQL',
          Image.open(SRC / 'witchrpg-rift.png').crop((380, 60, 1300, 549)), colours=128)
+    # MyNovel's first ink illustration (1216 x 832): the bottomless pit in the town square, rings of houses
+    # around it; the novel's own art, so the card reads as the book and not as its reading page
+    card('card-mynovel.svg', 'MYNOVEL', 'REACT + SDXL INK ART',
+         Image.open(SRC / 'mynovel-abyss.jpg').crop((0, 60, 1216, 707)), colours=64)
+    # the hub at 1600 x 1000 with the Hero folder open, its cards fanned out over the glass folders
+    card('card-kumpulantemplate.svg', 'KUMPULANTEMPLATE', 'REACT + VITE + 30 SITES',
+         Image.open(SRC / 'kumpulantemplate-hero.jpg').crop((230, 230, 1370, 836)), colours=64)
+    # the Belajar tab at 1600 x 1000, cropped to the 3x3 glass cube on its stand, the lesson panel left out
+    card('card-rubik3x3.svg', 'RUBIK 3X3', 'WEBGL 2 + REACT',
+         Image.open(SRC / 'rubik3x3-learn.jpg').crop((110, 140, 930, 576)), colours=64)
+    # the 2x2 glass cube it grew from, lit from inside in the Fire colour, at 1600 x 1000
+    card('card-rubik.svg', 'RUBIK PLAYING', 'WEBGL 2 + REACT',
+         Image.open(SRC / 'rubik-glass.jpg').crop((330, 130, 1290, 640)), colours=64)
     footer()
 
 
