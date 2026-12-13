@@ -24,7 +24,7 @@
 <img src="assets/pixel/character.svg?v=hoodie" align="right" width="44%" alt="Pixel art: Viter in a green hoodie, seen from behind, photographing the sunset in a flower field while the wind lifts the hair, the hood and the camera strap; petals drift past and two birds cross the sky.">
 
 - 🎓 **Information Technology** student
-- 🔭 Currently building **Nyxborne v2**, a pixel-art summoner RPG where every monster you beat can rise again in your army
+- 🔭 Currently building **MyNovel**, Jurang Kesembilan, a webtoon-style novel where every chapter plays as an ink comic you scroll through
 - 🌱 Learning more **three.js**, **Laravel 12** and **Astro**
 - 👾 Into pixel art, cozy 3D scenes and the small details
 - 📸 Off the keyboard: photography, event organizing and multimedia
@@ -94,8 +94,28 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/vitermoldy/WitchRPG-v2"><img src="assets/pixel/card-witchrpg-v2.svg" width="100%" alt="WitchRPG v2, three.js and MySQL"></a>
-  <br>Crimson Sovereign: Hutan, a third-person action RPG in an open forest valley. Block, parry and execute with a staff, bend reality with Chaos magic and raise the fallen into a shadow army of hundreds, then fly across five zones to a three-phase Hydra and six more bosses, with your witch kept with your account in MySQL. Every creature was blocked out in Blender first. <a href="https://github.com/vitermoldy/WitchRPG-v2">Repo</a>, and an <a href="https://github.com/vitermoldy/WitchRPG-v2-Easy-">Easy</a> version where every fallen enemy rises.
+  <img src="assets/pixel/card-mynovel.svg" width="100%" alt="MyNovel, React and SDXL ink art">
+  <br>Jurang Kesembilan, a webtoon-style novel I am writing in Indonesian: a city on the rim of a bottomless abyss, a rope offering every year, and Sera going down after her brother. Each of the 20 chapters plays as one long ink comic you scroll through, with about 30 illustrations drawn with SDXL on my own GPU, and a plain text version a click away. Still in development, so the repository is private for now.
+</td>
+<td width="50%" valign="top">
+  <img src="assets/pixel/card-kumpulantemplate.svg" width="100%" alt="KumpulanTemplate, React and Vite">
+  <br>One page for my templates: 30 sites from my repositories in eleven glass folders, from product heroes and 3D scenes to films you play by scrolling and UI components. Open a folder, its cards fan out, and each card opens the built site itself. Still in development, so the repository is private for now.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <img src="assets/pixel/card-rubik3x3.svg" width="100%" alt="Rubik 3x3, WebGL 2 and React">
+  <br>A glass Rubik's cube to learn the 3x3 on, in Indonesian: lessons that walk through the layer-by-layer method on the cube itself, a practice mode, and a solver that takes your own scramble and solves it stage by stage with the same algorithms. Still in development, so the repository is private for now.
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/vitermoldy/Rubik-Playing"><img src="assets/pixel/card-rubik.svg" width="100%" alt="Rubik Playing, WebGL 2 and React"></a>
+  <br>A 2x2 cube of frosted glass standing on one corner, lit from inside and ray traced in a single WebGL 2 shader. Halves of it turn now and then, the camera circles it until you drag, and eight swatches change its light. The 3x3 learning app grew from it. <a href="https://github.com/vitermoldy/Rubik-Playing">Repo</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <img src="assets/pixel/card-witchrpg-v2.svg" width="100%" alt="WitchRPG v2, three.js and MySQL">
+  <br>Crimson Sovereign: Hutan, a third-person action RPG in an open forest valley. Block, parry and execute with a staff, bend reality with Chaos magic and raise the fallen into a shadow army of hundreds, then fly across five zones to a three-phase Hydra and six more bosses, with your witch kept with your account in MySQL. Every creature was blocked out in Blender first, and an Easy version lets every fallen enemy rise. Still in development, so the repository is private for now.
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/vitermoldy/WitchRPG"><img src="assets/pixel/card-witchrpg.svg" width="100%" alt="WitchRPG, three.js and MySQL"></a>
@@ -190,6 +210,17 @@
   <a href="https://github.com/vitermoldy/Product-Website-v">Medianta</a> ·
   <a href="https://github.com/vitermoldy/Tubes-Proweb">Tubes-Proweb</a> ·
   <a href="https://github.com/vitermoldy/msbd-2026">msbd-2026</a>
+</p>
+
+<p align="center">
+  Templates from KumpulanTemplate:
+  <a href="https://github.com/vitermoldy/Product-Website-v2">Forge</a>,
+  <a href="https://github.com/vitermoldy/SwimmingPool">SwimmingPool</a>,
+  <a href="https://github.com/vitermoldy/Signal-CrowdHero">Signal-CrowdHero</a>,
+  <a href="https://github.com/vitermoldy/Ride-Aplication">GoRide</a>,
+  <a href="https://github.com/vitermoldy/Analytics-Dashboard-v1">Corbel Dashboard</a>,
+  <a href="https://github.com/vitermoldy/Story-Library">Story-Library</a> and
+  <a href="https://github.com/vitermoldy/Story-Animation">Story-Animation</a>
 </p>
 
 <h2><img src="assets/pixel/h-stats.svg" height="40" alt="GitHub stats"></h2>
