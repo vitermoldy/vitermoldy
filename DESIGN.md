@@ -47,14 +47,14 @@ the owner's real screenshots, reduced to pixels; Viygo has no screenshot here, s
 Lanskara (LandingPage-sitev1) and CloudStead share the last row: Lanskara from its hero at 1440
 (`tools/src/lanskara-hero.jpg`), CloudStead from its finished island at sunset without the interface
 (`tools/src/cloudstead-island.jpg`, the `?pratinjau=1400` view at 1600 x 1000). The two newest share the top
-row, so the table is a whole 2 x 9 grid. Since 26 November 2026 that row is WitchRPG v2 on the left, Ilyra and her
+row, so the table stays a whole grid (2 x 11 since 14 December 2026, see the end). From 26 November 2026 the top row was WitchRPG v2 on the left, Ilyra and her
 staff on the shore of Danau Hitam before the Hydra with all five necks up, the interface hidden
 (`tools/src/witchrpg-v2-hydra.png`, 1600 x 1000, cropped from the top so the heads stay whole, 64 colours), with a
 second link to its Easy version (WitchRPG-v2-Easy-, where every Umbra Rite succeeds), and WitchRPG (v1) on the
 right, the first-person Rift opening in the magenta sky between the city towers (`tools/src/witchrpg-rift.png`,
 1600 x 1000, cropped to the tear; 128 colours, because 64 merge the tear into the dusk, and the hands are lost at
-94 x 50). All three repositories are public; the Easy one was still empty on GitHub that day, so push it before the
-profile, or its link opens an empty repository.
+94 x 50). WitchRPG-v2 and its Easy version later became private (404 for visitors on 14 December 2026), so that
+card lost its links and ends with the private note, like every private project here.
 The second row is SongPlaylist-ForLearning on the left,
 its deck with the sign-in screen closed: the top card's cover and the cut-out corner holding the song title and its
 play button (`tools/src/songplaylist-deck.jpg`, 1600 x 1000, cropped to the card), and CoffeeStatus on the right,
@@ -130,6 +130,23 @@ Still held: every number comes from GitHub itself, every tool listed is used in 
 Simulation; Python also runs this profile's own `tools/`), every link was
 checked, every picture has alt text, and no text was invented about the owner beyond the About list, which the owner should
 confirm.
+
+## Cards added on 14 December 2026
+
+Four cards went on top, two rows of two (the owner chose highlights; the other new templates are linked in a
+line under the table instead of getting a card each):
+
+- **MyNovel** (left) and **KumpulanTemplate** (right). MyNovel shows its own first ink illustration, the pit in
+  the town square ringed by houses (`tools/src/mynovel-abyss.jpg`, 1216 x 832, from the repo's
+  `public/art/bab01-a.webp`). KumpulanTemplate shows the hub at 1600 x 1000 with the Hero folder open
+  (`tools/src/kumpulantemplate-hero.jpg`). Both repositories are private: cards without links, ending with the
+  private note.
+- **Rubik 3x3** (left, private, the Belajar tab cropped to the cube, `tools/src/rubik3x3-learn.jpg`) and
+  **Rubik Playing** (right, public, the 2x2 glass cube in its Fire colour, `tools/src/rubik-glass.jpg`). They
+  share a row the way the two WitchRPG versions do, which also keeps the table whole.
+
+All four are drawn at 64 colours. The About line now names MyNovel as the current build. The line of public
+templates under the table is joined with commas, not dots.
 
 ## Rebuild
 
